@@ -67,7 +67,7 @@ export function Pricing() {
             </table>
           </div>
           <p className="mt-3 text-center text-xs text-muted-foreground">
-            {'※ハイシーズンはGW期間、7/20〜8/31の土曜、花火大会開催日、年末年始12/30〜1/2'}
+            {'※ハイシーズンはGW期間、7/20〜8/31の土曜、花火大会開催日、年末年始12/29〜1/3'}
           </p>
         </div>
 
@@ -96,7 +96,7 @@ export function Pricing() {
             <ul className="flex flex-col gap-3">
               <li className="flex items-start gap-3">
                 <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                <span className="text-sm leading-relaxed text-muted-foreground">{'人数追加は+2,000円／1名（大人・子供・幼児共通）'}</span>
+                <span className="text-sm leading-relaxed text-muted-foreground">{'※2名様分まで含んだ料金となっています。3名様からは2,000円/人 追加'}</span>
               </li>
             </ul>
           </div>
